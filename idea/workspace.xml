@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="369d0bb3-0cb6-42cc-992c-ef38864817dd" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0007413524676272" />
+      <entry key="S2" value="1.293008639278637" />
+      <entry key="S5" value="2.1900906893432817" />
+      <entry key="S10" value="3.096629995455873" />
+      <entry key="S30" value="4.194034418238562" />
+      <entry key="S60" value="4.569981681089789" />
+      <entry key="M2" value="4.794784272853757" />
+      <entry key="M5" value="6.182105148484725" />
+      <entry key="M10" value="13.19236264646676" />
+      <entry key="M15" value="22.04618069565138" />
+      <entry key="M30" value="43.924751390936464" />
+      <entry key="H1" value="67.54756576161793" />
+      <entry key="H2" value="86.28286755196476" />
+      <entry key="H4" value="98.40618188706422" />
+      <entry key="D1" value="110.37037564260436" />
+      <entry key="W1" value="112.61912416436022" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="7.57441E-318" />
+      <entry key="S5" value="1.4182069297134858E-127" />
+      <entry key="S10" value="3.76590889469185E-64" />
+      <entry key="S30" value="7.240300711928131E-22" />
+      <entry key="S60" value="2.8259223347457086E-11" />
+      <entry key="M2" value="6.518416798298022E-6" />
+      <entry key="M5" value="0.015318773990763463" />
+      <entry key="M10" value="0.26054382963398215" />
+      <entry key="M15" value="0.7172963135338226" />
+      <entry key="M30" value="2.105944012347714" />
+      <entry key="H1" value="3.757021853068966" />
+      <entry key="H2" value="5.095113945372222" />
+      <entry key="H4" value="5.961514047305804" />
+      <entry key="D1" value="6.813366835906475" />
+      <entry key="W1" value="6.972982783552706" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8467453123625271" />
+      <entry key="MS500" value="0.9678558790253444" />
+      <entry key="S2" value="1.2608521249607845" />
+      <entry key="S5" value="2.1096624212263086" />
+      <entry key="S10" value="3.0041773146939352" />
+      <entry key="S30" value="4.138129399967626" />
+      <entry key="S60" value="4.53741397467326" />
+      <entry key="M2" value="4.77719472697637" />
+      <entry key="M5" value="6.1895224607622845" />
+      <entry key="M10" value="13.446351148345043" />
+      <entry key="M15" value="22.756226390528266" />
+      <entry key="M30" value="46.02300226449346" />
+      <entry key="H1" value="71.2985115896006" />
+      <entry key="H2" value="91.37409661262822" />
+      <entry key="H4" value="104.36549043567614" />
+      <entry key="D1" value="117.18333302807869" />
+      <entry key="W1" value="119.59204735235657" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NQI1jyH2BqliYDePVztN03nZN9" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "NON_MODAL_WELCOME_SCREEN_FIRST_RUN_V2": "true",
+    "Python.Untitled.executor": "Run",
+    "Python.deepseek_python_20261213_239ba8.executor": "Run",
+    "Python.wechat_article (1).executor": "Run",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "python.package.repositories"
+  }
+}]]></component>
+  <component name="PyConsoleOptionsProvider">
+    <option name="myPythonConsoleState">
+      <console-settings is-module-sdk="true">
+        <option name="myUseModuleSdk" value="true" />
+      </console-settings>
+    </option>
+  </component>
+  <component name="RunManager" selected="Python.wechat_article (1)">
+    <configuration name="Untitled" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PyCharmHome" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$APPLICATION_CONFIG_DIR$/HomeFiles" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$APPLICATION_CONFIG_DIR$/HomeFiles/Untitled.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="wechat_article (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PyCharmHome" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$APPLICATION_CONFIG_DIR$/HomeFiles" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$APPLICATION_CONFIG_DIR$/HomeFiles/wechat_article.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="wechat_article" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PyCharmHome" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$USER_HOME$/Downloads" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\Administrator\Downloads\wechat_article.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.wechat_article (1)" />
+        <item itemvalue="Python.wechat_article" />
+        <item itemvalue="Python.Untitled" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="369d0bb3-0cb6-42cc-992c-ef38864817dd" name="更改" comment="" />
+      <created>1797172651698</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797172651698</updated>
+      <workItem from="1797172657883" duration="871000" />
+      <workItem from="1797173540203" duration="4019000" />
+      <workItem from="1797244516817" duration="7313000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PyCharm_Home$wechat_article__1_.coverage" NAME="wechat_article (1) 覆盖结果" MODIFIED="1797250602140" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$APPLICATION_CONFIG_DIR$/HomeFiles" />
+    <SUITE FILE_PATH="coverage/PyCharm_Home$Untitled.coverage" NAME="Untitled 覆盖结果" MODIFIED="1797249159083" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$APPLICATION_CONFIG_DIR$/HomeFiles" />
+    <SUITE FILE_PATH="coverage/PyCharm_Home$deepseek_python_20261213_239ba8.coverage" NAME="deepseek_python_20261213_239ba8 覆盖结果" MODIFIED="1797250109397" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$USER_HOME$/Downloads" />
+  </component>
+</project>
